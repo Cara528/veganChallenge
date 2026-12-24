@@ -18,8 +18,8 @@ struct MainTabView: View {
     private let challengeTitles: [String] = [
         "發現 Vegan 料理",
         "認識 Vegan 創作者",
-        "連鎖店找一款無動實產品",
-        "情境模擬練習：買新鞋",
+        "認識標章：兔兔不哭",
+        "衣鞋或寢具 確認材質",
         "情境模擬練習：好友過生日",
         "問答題：關於B12",
         "心得打卡"

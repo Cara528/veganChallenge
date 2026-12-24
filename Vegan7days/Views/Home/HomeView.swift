@@ -6,8 +6,8 @@ struct HomeView: View {
     private let missionTitles: [String] = [
         "外食找一道 Vegan 餐點",
         "踩點一間 Vegan 餐廳",
-        "找一款無動物實驗的產品",
-        "情境模擬練習：買新鞋",
+        "認識標章：兔兔不哭",
+        "衣鞋或寢具 確認材質",
         "情境模擬練習：好友過生日",
         "了解 B12 怎麼補充",
         "心得打卡"
